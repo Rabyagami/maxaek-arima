@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data and results (too large / generated)
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+
+# Backup files
+*copy*
+*backup*
